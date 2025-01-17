@@ -15,18 +15,20 @@ Below are all the UWS effects, along with their associated items, triggering met
 <br>
 
 # Customization
+Below are the customizable options for each UWS effect, with their explanations and default values. To learn how to customize an effect, [visit here](https://github.com/akastrmix/Ultimate-Weapons?tab=readme-ov-file#customize-item--effect).
+<br><br>
 ## Anchor
 | Key | Description | Default value |
 | --- | --- | :---: |
-| `particle_id` | Particle played when teleporting | `minecraft:large_smoke` |
+| `particle_id` | Particle played before teleporting | `minecraft:large_smoke` |
 | `particle_spread` | Particle delta | 1 |
 | `particle_speed` | Particle speed | 0 |
 | `particle_count` | Particle count | 5 |
-| `sound_event_mark_location` | Sound played when placing first block | `minecraft:entity.ender_dragon.hurt` |
+| `sound_event_mark_location` | Sound played when placing the first block to mark location | `minecraft:entity.ender_dragon.hurt` |
 | `sound_pitch_mark_location` | Pitch of the above sound | 0.5 |
 | `sound_event_teleport` | Sound played when teleporting | `minecraft:entity.enderman.teleport` |
 | `sound_pitch_teleport` | Pitch of the above sound | 1 |
-| `use_cooldown` | Cooldown ticks between each teleport | 0 |
+| `use_cooldown` | Cooldown ticks between teleports | 0 |
 ## Edging
 | Key | Description | Default value |
 | --- | --- | :---: |
@@ -42,10 +44,99 @@ Below are all the UWS effects, along with their associated items, triggering met
 | `tier4_requirement` | Kills required to upgrade to tier 4 | 1000 |
 | `tier5_level` | Tier 5 sharpness level | 10 |
 | `tier5_requirement` | Kills required to upgrade to tier 5 | 2500 |
-| `use_cooldown` | Cooldown ticks between increases in kill count | 1 |
+| `use_cooldown` | Cooldown ticks between kill count gains | 1 |
 ## Eternity
 | Key | Description | Default value |
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
+| `use_cooldown` | Cooldown ticks between activations | 40 |
 
-## Editing continues...
+The `effects` key is an array `[]`, where each object (structured as `{id:,duration:,amplifier:,hide_particles:}`) represents a status effect applied to the target upon activation. You can add an infinite number of effects by including additional said objects in the array.
+
+**Inside a status effect:**
+| Key | Description | Default value |
+| --- | --- | :---: |
+| `id` | Effect id | *N/A* |
+| `duration` | Duration | *N/A* |
+| `amplifier` | Amplifier | *N/A* |
+| `hide_particles` | Particle invisibility | false |
+<br>
+
+> [!NOTE]
+> At least one object in the array is required for customization. Objects with missing or incorrectly formatted arguments in the array will be skipped.
+## Explosion
+| Key | Description | Default value |
+| --- | --- | :---: |
+| `damage` | Damage amount | 5 |
+| `damage_type` | Damage type | `uws:true_damage` |
+| `particle_id` | Particle played at the target on hit | `minecraft:cloud` |
+| `particle_spread` | Particle delta | 0 |
+| `particle_speed` | Particle speed | 1 |
+| `particle_count` | Particle count | 30 |
+| `sound_event` | Sound played at the target on hit | `minecraft:entity.generic.explode` |
+| `sound_pitch` | Pitch of the above sound | 1 |
+| `use_cooldown` | Cooldown ticks between activations | 100 |
+## Goldregen
+| Key | Description | Default value |
+| --- | --- | :---: |
+| `effects` | List of status effects to be applied | *N/A* |
+| `sound_event` | Sound played when consuming an item | `minecraft:entity.generic.eat` |
+| `sound_pitch` | Pitch of the above sound | 1 |
+| `use_cooldown` | Cooldown ticks between consumptions | 20 |
+
+The `effects` key functions the same as in the previous **Eternity** section. For details, please refer here.
+## Homing
+| Key | Description | Default value |
+| --- | --- | :---: |
+| `effective_probability` | The probability of the arrow being effective, ranging from 0 to 1 | 1 |
+| `effective_radius` | The distance at which the arrow homes in on the target | 6 |
+| `tracking_acceleration` | Acceleration while the arrow is tracking | 100 |
+| `tracking_speed_limit` | Speed limit while the arrow is tracking[^1] | 3000 |
+| `disable_crit` | Whether arrow crits are disabled | true |
+| `particle_id` | Particle trails of the arrow | `minecraft:witch` |
+| `particle_spread` | Particle delta | 0 |
+| `particle_speed` | Particle speed | 0 |
+| `particle_count` | Particle count | 1 |
+| `use_cooldown` | Cooldown ticks between effective shots | 0 |
+<br>
+
+> [!TIP]
+> Typically, the maximum speed of a regular arrow in this context is around 3000.
+## Lifesteal
+| Key | Description | Default value |
+| --- | --- | :---: |
+| `damage_percentage` | Health percentage of the target to drain | 25 |
+| `healing_percentage` | Healing percentage of the dealt damage | 25 |
+| `item_damage_multiplier` | Scale of item damage based on dealt damage | 50 |
+| `particle_id` | Particle played on target when hitting | `minecraft:block{block_state:"minecraft:redstone_block"}` |
+| `particle_spread` | Particle delta | 0.125 |
+| `particle_speed` | Particle speed | 0 |
+| `particle_count` | Particle count | 50 |
+| `sound_event` | Sound played at target when hitting | `minecraft:entity.item.break` |
+| `sound_pitch` | Pitch of the above sound | 0.8 |
+| `use_cooldown` | Cooldown ticks between activations | 0 |
+## Lightning Strike
+| Key | Description | Default value |
+| --- | --- | :---: |
+| `damage` | Damage amount | 5 |
+| `damage_type` | Damage type | `uws:true_damage` |
+| `lightning_immunity` | Lightning immunity for players within the bolt range | true |
+| `use_cooldown` | Cooldown ticks between activations | 140 |
+## Resilience
+| Key | Description | Default value |
+| --- | --- | :---: |
+| `effects` | List of status effects to be applied | *N/A* |
+
+The `effects` key functions the same as in the previous **Eternity** section. For details, please refer here.
+## Shatter
+| Key | Description | Default value |
+| --- | --- | :---: |
+| `mode` | destroy / keep / replace | destroy|
+| `item_damage_multiplier` | Scale of the item damage after an activation | 100 |
+| `particle_id` | Particle played on target when hitting | `minecraft:gust_emitter_small` |
+| `particle_spread` | Particle delta | 0 |
+| `particle_speed` | Particle speed | 0 |
+| `particle_count` | Particle count | 1 |
+| `sound_event` | Sound played when activating | `minecraft:entity.generic.explode` |
+| `sound_pitch` | Pitch of the above sound | 1 |
+| `use_cooldown` | Cooldown ticks between activations | 20 |
