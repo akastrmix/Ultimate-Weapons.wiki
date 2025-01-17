@@ -84,7 +84,7 @@ The `effects` key is an array `[]`, where each object (structured as `{id:,durat
 | `sound_pitch` | Pitch of the above sound | 1 |
 | `use_cooldown` | Cooldown ticks between consumptions | 20 |
 
-The `effects` key functions the same as in the previous **Eternity** section. For details, please refer here.
+The `effects` key functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
 ## Homing
 | Key | Description | Default value |
 | --- | --- | :---: |
@@ -127,7 +127,7 @@ The `effects` key functions the same as in the previous **Eternity** section. Fo
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
 
-The `effects` key functions the same as in the previous **Eternity** section. For details, please refer here.
+The `effects` key functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
 ## Shatter
 | Key | Description | Default value |
 | --- | --- | :---: |
