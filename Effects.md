@@ -28,12 +28,12 @@ Below are the customizable options for each UWS effect, with their explanations 
 | `sound_pitch_mark_location` | Pitch of the above sound | 0.5 |
 | `sound_event_teleport` | Sound played when teleporting | `minecraft:entity.enderman.teleport` |
 | `sound_pitch_teleport` | Pitch of the above sound | 1 |
-| `use_cooldown` | Cooldown ticks between teleports | 0 |
+| `use_cooldown` | Cooldown ticks between teleport attempts | 0 |
 ## Edging
 | Key | Description | Default value |
 | --- | --- | :---: |
 | `kill_count` | Total mobs killed | 0 |
-| `tier0_level` | Default sharpness level | 5 |
+| `tier0_level` | Initial sharpness level | 5 |
 | `tier1_level` | Tier 1 sharpness level | 6 |
 | `tier1_requirement` | Kills required to upgrade to tier 1 | 100 |
 | `tier2_level` | Tier 2 sharpness level | 7 |
@@ -59,7 +59,7 @@ The `effects` key is an array `[]`, where each object (structured as `{id:,durat
 | `id` | Effect id | *N/A* |
 | `duration` | Duration | *N/A* |
 | `amplifier` | Amplifier | *N/A* |
-| `hide_particles` | Particle invisibility | false |
+| `hide_particles` | Whether to hide effect particles | false |
 <br>
 
 > [!NOTE]
@@ -90,8 +90,8 @@ The `effects` key functions the same as in the previous **Eternity** section. Fo
 | --- | --- | :---: |
 | `effective_probability` | The probability of the arrow being effective, ranging from 0 to 1 | 1 |
 | `effective_radius` | The distance at which the arrow homes in on the target | 6 |
-| `tracking_acceleration` | Acceleration while the arrow is tracking | 100 |
-| `tracking_speed_limit` | Speed limit while the arrow is tracking[^1] | 3000 |
+| `tracking_acceleration` | Speed added to the arrow per tick while tracking | 100 |
+| `tracking_speed_limit` | Speed limit of the arrow while tracking | 3000 |
 | `disable_crit` | Whether arrow crits are disabled | true |
 | `particle_id` | Particle trails of the arrow | `minecraft:witch` |
 | `particle_spread` | Particle delta | 0 |
@@ -105,16 +105,16 @@ The `effects` key functions the same as in the previous **Eternity** section. Fo
 ## Lifesteal
 | Key | Description | Default value |
 | --- | --- | :---: |
-| `damage_percentage` | Health percentage of the target to drain | 25 |
-| `healing_percentage` | Healing percentage of the dealt damage | 25 |
-| `item_damage_multiplier` | Scale of item damage based on dealt damage | 50 |
-| `particle_id` | Particle played on target when hitting | `minecraft:block{block_state:"minecraft:redstone_block"}` |
+| `damage_percentage` | Percentage of the target’s health to drain | 25 |
+| `healing_percentage` | Lifesteal percentage of the damage dealt | 25 |
+| `item_damage_multiplier` | Multiplier for item damage based on the damage dealt | 50 |
+| `particle_id` | Particle played at the target on hit | `minecraft:block{block_state:"minecraft:redstone_block"}` |
 | `particle_spread` | Particle delta | 0.125 |
 | `particle_speed` | Particle speed | 0 |
 | `particle_count` | Particle count | 50 |
-| `sound_event` | Sound played at target when hitting | `minecraft:entity.item.break` |
+| `sound_event` | Sound played at target on hit | `minecraft:entity.item.break` |
 | `sound_pitch` | Pitch of the above sound | 0.8 |
-| `use_cooldown` | Cooldown ticks between activations | 0 |
+| `use_cooldown` | Cooldown ticks between uses | 0 |
 ## Lightning Strike
 | Key | Description | Default value |
 | --- | --- | :---: |
@@ -132,11 +132,11 @@ The `effects` key functions the same as in the previous **Eternity** section. Fo
 | Key | Description | Default value |
 | --- | --- | :---: |
 | `mode` | destroy / keep / replace | destroy|
-| `item_damage_multiplier` | Scale of the item damage after an activation | 100 |
-| `particle_id` | Particle played on target when hitting | `minecraft:gust_emitter_small` |
+| `item_damage_multiplier` | Multiplier for item damage on activation | 100 |
+| `particle_id` | Particle played at the target block when hit | `minecraft:gust_emitter_small` |
 | `particle_spread` | Particle delta | 0 |
 | `particle_speed` | Particle speed | 0 |
 | `particle_count` | Particle count | 1 |
-| `sound_event` | Sound played when activating | `minecraft:entity.generic.explode` |
+| `sound_event` | Sound played at the target block when hit | `minecraft:entity.generic.explode` |
 | `sound_pitch` | Pitch of the above sound | 1 |
 | `use_cooldown` | Cooldown ticks between activations | 20 |
