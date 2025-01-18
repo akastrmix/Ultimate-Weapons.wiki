@@ -1,5 +1,5 @@
 # Effect list
-Below are all the UWS effects, along with their associated items, triggering methods, and the minimum required data for triggering.
+Below are all the UWS effects, along with their associated items, triggering mechanics, and the minimum required data for triggering.
 | Effect | Item | Triggering | Required data |
 | --- | --- | --- | --- |
 | Anchor | Voidbox | advancement | `custom_data` |
@@ -15,7 +15,7 @@ Below are all the UWS effects, along with their associated items, triggering met
 <br>
 
 # Customization
-Below are the customizable options for each UWS effect, with their explanations and default values. To learn how to customize an effect, [visit here](https://github.com/akastrmix/Ultimate-Weapons?tab=readme-ov-file#customize-item--effect).
+Below are the customizable options for each UWS effect, along with explanations and default values. For instructions on how to customize an effect, [visit here](https://github.com/akastrmix/Ultimate-Weapons?tab=readme-ov-file#customize-item--effect).
 <br><br>
 ## Anchor
 | Key | Description | Default value |
@@ -51,7 +51,7 @@ Below are the customizable options for each UWS effect, with their explanations 
 | `effects` | List of status effects to be applied | *N/A* |
 | `use_cooldown` | Cooldown ticks between activations | 40 |
 
-The `effects` key is an array `[]`, where each object (structured as `{id:,duration:,amplifier:,hide_particles:}`) represents a status effect applied to the target upon activation. You can add an infinite number of effects by including additional said objects in the array.
+The `effects` key in the table is an array `[]`, where each object (structured as `{id:,duration:,amplifier:,hide_particles:}`) represents a status effect applied to the target upon activation. You can add an infinite number of effects by including additional said objects in the array.
 
 **Inside a status effect:**
 | Key | Description | Default value |
@@ -63,11 +63,11 @@ The `effects` key is an array `[]`, where each object (structured as `{id:,durat
 <br>
 
 > [!NOTE]
-> At least one object in the array is required for customization. Objects with missing or incorrectly formatted arguments in the array will be skipped.
+> At least one object `{}` in the array is required for customization. Objects with missing or incorrectly formatted arguments in the array will be skipped.
 ## Explosion
 | Key | Description | Default value |
 | --- | --- | :---: |
-| `damage` | Damage amount | 5 |
+| `damage` | Damage dealt on impact | 5 |
 | `damage_type` | Damage type | `uws:true_damage` |
 | `particle_id` | Particle played at the target on hit | `minecraft:cloud` |
 | `particle_spread` | Particle delta | 0 |
@@ -84,7 +84,7 @@ The `effects` key is an array `[]`, where each object (structured as `{id:,durat
 | `sound_pitch` | Pitch of the above sound | 1 |
 | `use_cooldown` | Cooldown ticks between consumptions | 20 |
 
-The `effects` key functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
+The `effects` key in the table functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
 ## Homing
 | Key | Description | Default value |
 | --- | --- | :---: |
@@ -101,13 +101,13 @@ The `effects` key functions the same as in the previous **Eternity** section. Fo
 <br>
 
 > [!TIP]
-> Typically, the maximum speed of a regular arrow in this context is around 3000.
+> Typically, the maximum speed of a regular arrow in this context is around 3000, while the speed of an arrow shot with no charge is just over 300.
 ## Lifesteal
 | Key | Description | Default value |
 | --- | --- | :---: |
 | `damage_percentage` | Percentage of the target’s health to drain | 25 |
 | `healing_percentage` | Lifesteal percentage of the damage dealt | 25 |
-| `item_damage_multiplier` | Multiplier for item damage based on the damage dealt | 50 |
+| `item_damage_multiplier` | Multiplier for item damage based on dealt damage | 50 |
 | `particle_id` | Particle played at the target on hit | `minecraft:block{block_state:"minecraft:redstone_block"}` |
 | `particle_spread` | Particle delta | 0.125 |
 | `particle_speed` | Particle speed | 0 |
@@ -118,25 +118,25 @@ The `effects` key functions the same as in the previous **Eternity** section. Fo
 ## Lightning Strike
 | Key | Description | Default value |
 | --- | --- | :---: |
-| `damage` | Damage amount | 5 |
+| `damage` | Damage dealt on impact | 5 |
 | `damage_type` | Damage type | `uws:true_damage` |
-| `lightning_immunity` | Lightning immunity for players within the bolt range | true |
+| `lightning_immunity` | Lightning immunity for players in the bolt range | true |
 | `use_cooldown` | Cooldown ticks between activations | 140 |
 ## Resilience
 | Key | Description | Default value |
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
 
-The `effects` key functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
+The `effects` key in the table functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
 ## Shatter
 | Key | Description | Default value |
 | --- | --- | :---: |
 | `mode` | destroy / keep / replace | destroy|
 | `item_damage_multiplier` | Multiplier for item damage on activation | 100 |
-| `particle_id` | Particle played at the target block when hit | `minecraft:gust_emitter_small` |
+| `particle_id` | Particle played at the target block when activating | `minecraft:gust_emitter_small` |
 | `particle_spread` | Particle delta | 0 |
 | `particle_speed` | Particle speed | 0 |
 | `particle_count` | Particle count | 1 |
-| `sound_event` | Sound played at the target block when hit | `minecraft:entity.generic.explode` |
+| `sound_event` | Sound played at the target block when activating | `minecraft:entity.generic.explode` |
 | `sound_pitch` | Pitch of the above sound | 1 |
 | `use_cooldown` | Cooldown ticks between activations | 20 |
