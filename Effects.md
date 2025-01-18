@@ -63,7 +63,7 @@ The `effects` key in the table is an array `[]`, where each object `{}` represen
 <br>
 
 > [!NOTE]
-> At least one object `{}` in the array is required for customization. Objects with missing or incorrectly formatted arguments in the array will be skipped during execution.
+> At least one object `{}` in the array is required for the customization of status effects. Objects with missing or incorrectly formatted arguments in the array will be skipped during execution.
 ## Explosion
 | Key | Description | Default value |
 | --- | --- | :---: |
