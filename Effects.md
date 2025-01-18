@@ -51,7 +51,7 @@ Below are the customizable options for each UWS effect, along with explanations 
 | `effects` | List of status effects to be applied | *N/A* |
 | `use_cooldown` | Cooldown ticks between activations | 40 |
 
-The `effects` key in the table is an array `[]`, where each object `{}` represents a status effect applied to the target upon activation. You can add an infinite number of effects by including additional said objects in the array.
+The `effects` key in the table is an array `[]`, where each object `{}` represents a status effect applied to the target upon activation. You can add an infinite number of effects by including additional objects in the array.
 
 **Inside a status effect:**
 | Key | Description | Default value |
