@@ -44,7 +44,7 @@ Below are the customizable options for each UWS effect, along with explanations 
 | `tier4_requirement` | Kills required to upgrade to tier 4 | 1000 |
 | `tier5_level` | Tier 5 sharpness level | 10 |
 | `tier5_requirement` | Kills required to upgrade to tier 5 | 2500 |
-| `use_cooldown` | Cooldown ticks between kill count gains | 1 |
+| `use_cooldown` | Cooldown ticks between kill count updates | 1 |
 ## Eternity
 | Key | Description | Default value |
 | --- | --- | :---: |
@@ -63,7 +63,7 @@ The `effects` key in the table is an array `[]`, where each object `{}` represen
 <br>
 
 > [!NOTE]
-> At least one object `{}` in the array is required for customization. Objects with missing or incorrectly formatted arguments in the array will be skipped.
+> At least one object `{}` in the array is required for customization. Objects with missing or incorrectly formatted arguments in the array will be skipped during execution.
 ## Explosion
 | Key | Description | Default value |
 | --- | --- | :---: |
@@ -131,7 +131,7 @@ The `effects` key in the table functions the same as in the previous **Eternity*
 ## Shatter
 | Key | Description | Default value |
 | --- | --- | :---: |
-| `mode` | destroy / keep / replace | destroy|
+| `mode` | destroy / keep / replace | destroy |
 | `item_damage_multiplier` | Multiplier for item damage on activation | 100 |
 | `particle_id` | Particle played at the target block when activating | `minecraft:gust_emitter_small` |
 | `particle_spread` | Particle delta | 0 |
