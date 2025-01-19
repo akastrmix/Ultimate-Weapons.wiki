@@ -102,7 +102,7 @@ The `effects` key in the table functions the same as in the previous **Eternity*
 <br>
 
 > [!TIP]
-> Typically, the maximum speed of a regular arrow in this context is around 3000, while the speed of an arrow shot with no charge is just over 300.
+> In this context, the speed of an arrow shot at full charge typically reaches around 3000, while the speed of an arrow shot with no charge is just over 300.
 ## Lifesteal
 | Key | Description | Default value |
 | --- | --- | :---: |
