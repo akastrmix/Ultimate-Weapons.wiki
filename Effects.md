@@ -1,6 +1,6 @@
 - [简体中文](https://github.com/akastrmix/Ultimate-Weapons/wiki/%E6%95%88%E6%9E%9C)
 # Effect list
-Below are all the UWS effects, along with their associated items, triggering mechanics, and the minimum required data for triggering.
+Below are all the UWS effects, along with their [associated items](https://github.com/akastrmix/Ultimate-Weapons/wiki/Items), triggering mechanics, and the minimum required data for triggering.
 | Effect | Item | Triggering | Required data |
 | --- | --- | --- | --- |
 | Anchor | Voidbox | advancement | `custom_data` |
