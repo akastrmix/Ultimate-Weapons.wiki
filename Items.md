@@ -1,3 +1,5 @@
+- [简体中文](https://github.com/akastrmix/Ultimate-Weapons/wiki/%E7%89%A9%E5%93%81)
+
 Below is a list of all UWS items. To view the associated UWS effects, [visit here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects).
 <br><br>
 ### Artemis' Bow
