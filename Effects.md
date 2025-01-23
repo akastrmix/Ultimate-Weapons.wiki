@@ -19,7 +19,7 @@ Below are all the UWS effects, along with their associated items, triggering mec
 Below are the customizable options for each UWS effect, along with explanations and default values. For instructions on how to customize an effect, [visit here](https://github.com/akastrmix/Ultimate-Weapons?tab=readme-ov-file#customize-item--effect).
 <br><br>
 ## Anchor
-| Key | Description | Default value |
+| Field | Description | Default value |
 | --- | --- | :---: |
 | `particle_id` | Particle played before teleporting | `minecraft:large_smoke` |
 | `particle_spread` | Particle delta | 1 |
@@ -31,7 +31,7 @@ Below are the customizable options for each UWS effect, along with explanations 
 | `sound_pitch_teleport` | Pitch of the above sound | 1 |
 | `use_cooldown` | Cooldown ticks between teleport attempts | 0 |
 ## Edging
-| Key | Description | Default value |
+| Field | Description | Default value |
 | --- | --- | :---: |
 | `kill_count` | Total mobs killed | 0 |
 | `tier0_level` | Initial sharpness level | 5 |
@@ -47,26 +47,26 @@ Below are the customizable options for each UWS effect, along with explanations 
 | `tier5_requirement` | Kills required to upgrade to tier 5 | 2500 |
 | `use_cooldown` | Cooldown ticks between kill count updates | 1 |
 ## Eternity
-| Key | Description | Default value |
+| Field | Description | Default value |
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
 | `use_cooldown` | Cooldown ticks between activations | 40 |
 
-The `effects` key in the table is an array `[]`, where each object `{}` represents a status effect applied to the target upon activation. You can add an infinite number of effects by including additional objects in the array.
+The `effects` field in the table is an array `[]`, where each object `{}` represents a status effect applied to the target upon activation. You can add an infinite number of effects by including additional objects in the array.
 
 **Inside a status effect:**
-| Key | Description | Default value |
+| Field | Description | Default value |
 | --- | --- | :---: |
 | `id` | Effect id | *N/A* |
-| `duration` | Duration | *N/A* |
-| `amplifier` | Amplifier | *N/A* |
+| `duration` | Effect duration | *N/A* |
+| `amplifier` | Effect amplifier | *N/A* |
 | `hide_particles` | Whether to hide effect particles | false |
 <br>
 
 > [!NOTE]
-> At least one object `{}` in the array is required for the customization of status effects. Objects with missing or incorrectly formatted arguments in the array will be skipped during execution.
+> At least one object `{}` in the `effects` array is required for the customization of status effects. Objects with missing or incorrectly formatted arguments in the array will be skipped during execution.
 ## Explosion
-| Key | Description | Default value |
+| Field | Description | Default value |
 | --- | --- | :---: |
 | `damage` | Damage dealt on impact | 5 |
 | `damage_type` | Damage type | `uws:true_damage` |
@@ -78,19 +78,19 @@ The `effects` key in the table is an array `[]`, where each object `{}` represen
 | `sound_pitch` | Pitch of the above sound | 1 |
 | `use_cooldown` | Cooldown ticks between activations | 100 |
 ## Goldregen
-| Key | Description | Default value |
+| Field | Description | Default value |
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
-| `sound_event` | Sound played when consuming an item | `minecraft:entity.generic.eat` |
+| `sound_event` | Sound played after consuming an item | `minecraft:entity.generic.eat` |
 | `sound_pitch` | Pitch of the above sound | 1 |
 | `use_cooldown` | Cooldown ticks between consumptions | 20 |
 
-The `effects` key in the table functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
+The `effects` field in the table functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
 ## Homing
-| Key | Description | Default value |
+| Field | Description | Default value |
 | --- | --- | :---: |
 | `effective_probability` | The probability of the arrow being effective, ranging from 0 to 1 | 1 |
-| `effective_radius` | The distance at which the arrow homes in on the target | 6 |
+| `effective_radius` | The distance at which an effective arrow homes in on the target | 6 |
 | `tracking_acceleration` | Speed added to the arrow per tick while tracking | 100 |
 | `tracking_speed_limit` | Speed limit of the arrow while tracking | 3000 |
 | `disable_crit` | Whether arrow crits are disabled | true |
@@ -102,13 +102,13 @@ The `effects` key in the table functions the same as in the previous **Eternity*
 <br>
 
 > [!TIP]
-> In this context, the speed of an arrow shot at full charge typically reaches around 3000, while the speed of an arrow shot with no charge is just over 300.
+> In this context, the speed of an arrow shot at full charge typically reaches around 3000, while an uncharged shot reaches just over 300.
 ## Lifesteal
-| Key | Description | Default value |
+| Field | Description | Default value |
 | --- | --- | :---: |
 | `damage_percentage` | Percentage of the target’s health to drain | 25 |
 | `healing_percentage` | Lifesteal percentage of the damage dealt | 25 |
-| `item_damage_multiplier` | Multiplier for item damage based on dealt damage | 50 |
+| `item_damage_multiplier` | Multiplier applied to item damage based on dealt damage | 50 |
 | `particle_id` | Particle played at the target on hit | `minecraft:block{block_state:"minecraft:redstone_block"}` |
 | `particle_spread` | Particle delta | 0.125 |
 | `particle_speed` | Particle speed | 0 |
@@ -117,23 +117,23 @@ The `effects` key in the table functions the same as in the previous **Eternity*
 | `sound_pitch` | Pitch of the above sound | 0.8 |
 | `use_cooldown` | Cooldown ticks between uses | 0 |
 ## Lightning Strike
-| Key | Description | Default value |
+| Field | Description | Default value |
 | --- | --- | :---: |
 | `damage` | Damage dealt on impact | 5 |
 | `damage_type` | Damage type | `uws:true_damage` |
 | `lightning_immunity` | Lightning immunity for players in the bolt range | true |
 | `use_cooldown` | Cooldown ticks between activations | 140 |
 ## Resilience
-| Key | Description | Default value |
+| Field | Description | Default value |
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
 
-The `effects` key in the table functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
+The `effects` field in the table functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
 ## Shatter
-| Key | Description | Default value |
+| Field | Description | Default value |
 | --- | --- | :---: |
 | `mode` | destroy / keep / replace | destroy |
-| `item_damage_multiplier` | Multiplier for item damage on activation | 100 |
+| `item_damage_multiplier` | Multiplier applied to item damage on activation | 100 |
 | `particle_id` | Particle played at the target block when activating | `minecraft:gust_emitter_small` |
 | `particle_spread` | Particle delta | 0 |
 | `particle_speed` | Particle speed | 0 |
