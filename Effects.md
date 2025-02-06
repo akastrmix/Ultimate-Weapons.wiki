@@ -13,6 +13,7 @@ Below are all the UWS effects, along with their [associated items](https://githu
 | Lightning Strike | Axe of Perun | enchantment | enchantment |
 | Resilience | Barbarian Chestplate | enchantment | enchantment |
 | Shatter | World Breaker | enchantment | enchantment |
+| Smelting | Smelter's Pickaxe | enchantment | enchantment |
 <br>
 
 # Customization
@@ -21,14 +22,15 @@ Below are the customizable options for each UWS effect, along with explanations 
 ## Anchor
 | Field | Description | Default value |
 | --- | --- | :---: |
+| `can_be_broken_by` | Items required to break and collect the Anchor block | `#uws:can_break_anchor` |
 | `particle_id` | Particle played before teleporting | `minecraft:large_smoke` |
 | `particle_spread` | Particle delta | 1 |
 | `particle_speed` | Particle speed | 0 |
 | `particle_count` | Particle count | 5 |
 | `sound_event_mark_location` | Sound played when placing the first block to mark location | `minecraft:entity.ender_dragon.hurt` |
-| `sound_pitch_mark_location` | Pitch of the above sound | 0.5 |
+| `sound_pitch_mark_location` | Pitch of the marking sound | 0.5 |
 | `sound_event_teleport` | Sound played when teleporting | `minecraft:entity.enderman.teleport` |
-| `sound_pitch_teleport` | Pitch of the above sound | 1 |
+| `sound_pitch_teleport` | Pitch of the teleporting sound | 1 |
 | `use_cooldown` | Cooldown ticks between teleport attempts | 0 |
 ## Edging
 | Field | Description | Default value |
@@ -68,31 +70,33 @@ The `effects` field in the table is an array `[]`, where each object `{}` repres
 ## Explosion
 | Field | Description | Default value |
 | --- | --- | :---: |
-| `damage` | Damage dealt on impact | 5 |
+| `damage` | Damage dealt on hit | 5 |
 | `damage_type` | Damage type | `uws:true_damage` |
 | `particle_id` | Particle played at the target on hit | `minecraft:cloud` |
 | `particle_spread` | Particle delta | 0 |
 | `particle_speed` | Particle speed | 1 |
 | `particle_count` | Particle count | 30 |
 | `sound_event` | Sound played at the target on hit | `minecraft:entity.generic.explode` |
-| `sound_pitch` | Pitch of the above sound | 1 |
+| `sound_pitch` | Pitch of the sound played on hit | 1 |
 | `use_cooldown` | Cooldown ticks between activations | 100 |
 ## Goldregen
 | Field | Description | Default value |
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
 | `sound_event` | Sound played after consuming an item | `minecraft:entity.generic.eat` |
-| `sound_pitch` | Pitch of the above sound | 1 |
+| `sound_pitch` | Pitch of the sound played after consuming the item | 1 |
 | `use_cooldown` | Cooldown ticks between consumptions | 20 |
 
 The `effects` field in the table functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
 ## Homing
 | Field | Description | Default value |
 | --- | --- | :---: |
-| `effective_probability` | The probability of the arrow being effective, ranging from 0 to 1 | 1 |
-| `effective_radius` | The distance at which an effective arrow homes in on the target | 6 |
+| `effective_probability` | Probability of the arrow being effective (0 to 1) | 1 |
+| `effective_time` | Time duration the arrow remains effective (-1 for infinite) | -1 |
+| `ignored_entities` | Entity types the arrow will ignore | `#uws:homing_ignored` |
+| `tracking_radius` | Distance at which an effective arrow homes in on the target | 6 |
 | `tracking_acceleration` | Speed added to the arrow per tick while tracking | 100 |
-| `tracking_speed_limit` | Speed limit of the arrow while tracking | 3000 |
+| `tracking_speed_limit` | Maximum speed the arrow can reach while tracking | 3000 |
 | `disable_crit` | Whether arrow crits are disabled | true |
 | `particle_id` | Particle trails of the arrow | `minecraft:witch` |
 | `particle_spread` | Particle delta | 0 |
@@ -107,21 +111,21 @@ The `effects` field in the table functions the same as in the previous **Eternit
 | Field | Description | Default value |
 | --- | --- | :---: |
 | `damage_percentage` | Percentage of the target’s health to drain | 25 |
-| `healing_percentage` | Lifesteal percentage of the damage dealt | 25 |
+| `healing_percentage` | Percentage of the damage dealt to heal | 25 |
 | `item_damage_multiplier` | Multiplier applied to item damage based on dealt damage | 50 |
 | `particle_id` | Particle played at the target on hit | `minecraft:block{block_state:"minecraft:redstone_block"}` |
 | `particle_spread` | Particle delta | 0.125 |
 | `particle_speed` | Particle speed | 0 |
 | `particle_count` | Particle count | 50 |
 | `sound_event` | Sound played at target on hit | `minecraft:entity.item.break` |
-| `sound_pitch` | Pitch of the above sound | 0.8 |
+| `sound_pitch` | Pitch of the sound played on hit | 0.8 |
 | `use_cooldown` | Cooldown ticks between uses | 0 |
 ## Lightning Strike
 | Field | Description | Default value |
 | --- | --- | :---: |
-| `damage` | Damage dealt on impact | 5 |
+| `damage` | Damage dealt on hit | 5 |
 | `damage_type` | Damage type | `uws:true_damage` |
-| `lightning_immunity` | Lightning immunity for players in the bolt range | true |
+| `lightning_immunity` | Immunity to lightning damage for players within bolt range | true |
 | `use_cooldown` | Cooldown ticks between activations | 140 |
 ## Resilience
 | Field | Description | Default value |
@@ -139,5 +143,16 @@ The `effects` field in the table functions the same as in the previous **Eternit
 | `particle_speed` | Particle speed | 0 |
 | `particle_count` | Particle count | 1 |
 | `sound_event` | Sound played at the target block when activating | `minecraft:entity.generic.explode` |
-| `sound_pitch` | Pitch of the above sound | 1 |
+| `sound_pitch` | Pitch of the sound played when activating | 1 |
 | `use_cooldown` | Cooldown ticks between activations | 20 |
+## Smelting
+| Field | Description | Default value |
+| --- | --- | :---: |
+| `item_damage_multiplier` | Multiplier applied to item damage on activation | 0 |
+| `particle_id` | Particle played at the ore when activating | `minecraft:flame` |
+| `particle_spread` | Particle delta | 0.2 |
+| `particle_speed` | Particle speed | 0 |
+| `particle_count` | Particle count | 10 |
+| `sound_event` | Sound played at the ore when activating | `minecraft:intentionally_empty` |
+| `sound_pitch` | Pitch of the sound played when activating | 1 |
+| `use_cooldown` | Cooldown ticks between activations | 0 |
