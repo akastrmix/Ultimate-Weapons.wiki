@@ -92,8 +92,8 @@ The `effects` field in the table functions the same as in the previous **Eternit
 | Field | Description | Default value |
 | --- | --- | :---: |
 | `effective_probability` | Probability of the arrow being effective (0 to 1) | 1 |
-| `effective_time` | Time duration the arrow remains effective (-1 for infinite) | -1 |
-| `ignored_entities` | Entity types the arrow will ignore | `#uws:homing_ignored` |
+| `effective_time` | Time duration in ticks the arrow remains effective (-1 for infinite) | -1 |
+| `ignored_entities` | Entity types for the arrow to ignore | `#uws:homing_ignored` |
 | `tracking_radius` | Distance at which an effective arrow homes in on the target | 6 |
 | `tracking_acceleration` | Speed added to the arrow per tick while tracking | 100 |
 | `tracking_speed_limit` | Maximum speed the arrow can reach while tracking | 3000 |
@@ -149,10 +149,10 @@ The `effects` field in the table functions the same as in the previous **Eternit
 | Field | Description | Default value |
 | --- | --- | :---: |
 | `item_damage_multiplier` | Multiplier applied to item damage on activation | 0 |
-| `particle_id` | Particle played at the ore when activating | `minecraft:flame` |
+| `particle_id` | Particle played at the dropped ore when activating | `minecraft:flame` |
 | `particle_spread` | Particle delta | 0.2 |
 | `particle_speed` | Particle speed | 0 |
 | `particle_count` | Particle count | 10 |
-| `sound_event` | Sound played at the ore when activating | `minecraft:intentionally_empty` |
+| `sound_event` | Sound played at the dropped ore when activating | `minecraft:intentionally_empty` |
 | `sound_pitch` | Pitch of the sound played when activating | 1 |
 | `use_cooldown` | Cooldown ticks between activations | 0 |
