@@ -31,3 +31,6 @@ Place one Voidbox anywhere in the world, and upon placing the second, you will b
 <br><br>
 ### World Breaker
 Instantly destroys blocks that are unbreakable or take a long time to mine (1 second cooldown).
+<br><br>
+### Smelter's Pickaxe
+Smelts ores automatically.
