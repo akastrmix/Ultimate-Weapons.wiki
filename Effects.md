@@ -4,20 +4,21 @@ Below are all the UWS effects, along with their [associated items](https://githu
 | Effect | Item | Triggering | Required data |
 | --- | --- | --- | --- |
 | Anchor | Voidbox | advancement | `custom_data` |
-| Edging | Bloodlust | advancement | enchantment or `custom_data` |
-| Eternity | Exodus | advancement | enchantment or `custom_data` |
+| Edging | Bloodlust | advancement | `custom_data` |
+| Eternity | Exodus | advancement | `custom_data` |
 | Explosion | Excalibur | enchantment | enchantment |
 | Goldregen | Golden Head | advancement | `consumable` and `custom_data` |
 | Homing | Artemis' Bow | enchantment | enchantment |
 | Lifesteal | Death's Scythe | enchantment | enchantment |
 | Lightning Strike | Axe of Perun | enchantment | enchantment |
 | Resilience | Barbarian Chestplate | enchantment | enchantment |
+| Shadow Step | Shadow Blade | advancement | `consumable` and `custom_data` |
 | Shatter | World Breaker | enchantment | enchantment |
 | Smelting | Smelter's Pickaxe | enchantment | enchantment |
 <br>
 
 # Customization
-Below are the customizable options for each UWS effect, along with explanations and default values. For instructions on how to customize an effect, [visit here](https://github.com/akastrmix/Ultimate-Weapons?tab=readme-ov-file#customize-item--effect).
+Below are the customizable options for each UWS effect with explanations and default values. For instructions on how to customize an effect, [visit here](https://github.com/akastrmix/Ultimate-Weapons?tab=readme-ov-file#customize-item--effect).
 <br><br>
 ## Anchor
 | Field | Description | Default value |
@@ -131,6 +132,23 @@ The `effects` field in the table functions the same as in the previous **Eternit
 | Field | Description | Default value |
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
+
+The `effects` field in the table functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
+## Shadow Step
+| Field | Description | Default value |
+| --- | --- | :---: |
+| `effects` | List of status effects to be applied | *N/A* |
+| `duration` | Time duration for how long the state remains active, matching the duration of the status effects | 200 |
+| `deactivate_condition` | Conditions under which the state will be forcibly deactivated, available options: `hit`, `crit_hit`, `taken_hit`, `taken_crit_hit` | `["crit_hit","taken_hit"]` |
+| `particle_id` | Particle played at the player when activating | `minecraft:large_smoke` |
+| `particle_spread` | Particle delta | 0.2 |
+| `particle_speed` | Particle speed | 0 |
+| `particle_count` | Particle count | 30 |
+| `sound_event_activate` | Sound played at the player when activating | `minecraft:entity.generic.extinguish_fire` |
+| `sound_pitch_activate` | Pitch of the sound played when activating | 1 |
+| `sound_event_deactivate` | Sound played at the player when deactivating | `minecraft:entity.generic.extinguish_fire` |
+| `sound_pitch_deactivate` | Pitch of the sound played when deactivating | 1 |
+| `use_cooldown` | Cooldown ticks applied after the state ends | 600 |
 
 The `effects` field in the table functions the same as in the previous **Eternity** section. For details, please [refer here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects#eternity).
 ## Shatter
