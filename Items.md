@@ -3,34 +3,49 @@
 Below is a list of all UWS items. To view the associated UWS effects, [visit here](https://github.com/akastrmix/Ultimate-Weapons/wiki/Effects).
 <br><br>
 ### Artemis' Bow
-Fired arrows will home in on the nearest mob within a range of 6 blocks.
+Arrows fired from this weapon will home in on the nearest mob within 6 blocks.
 <br><br>
 ### Axe of Perun
-Strikes lightning, dealing 1.5 hearts of damage (7 second cooldown).
+Strikes lightning on hit, dealing 2 hearts of damage.
+<br><br>
+Cooldown: 7 seconds
 <br><br>
 ### Barbarian Chestplate
 Grants Strength I & Resistance I while wearing.
 <br><br>
 ### Bloodlust
-Killing mobs with this sword gradually grants additional levels of Sharpness, up to a maximum of 5.
+Gradually gains additional levels of Sharpness with kills, up to a limit of 5.
 <br><br>
 ### Death's Scythe
 Deals 25% of your target's health as damage, and lifesteals 25% of the damage dealt.
 <br><br>
 ### Excalibur
-Smites on hit, dealing 2.5 hearts of damage (5 second cooldown).
+Smites on hit, dealing 2.5 hearts of damage.
+<br><br>
+Cooldown: 5 seconds
 <br><br>
 ### Exodus
-Regenerates a small portion of health when hitting your target (2 second cooldown).
+Gains Regeneration II for 3 seconds when you hit a target.
+<br><br>
+Cooldown: 2 seconds
 <br><br>
 ### Golden Head
-Consume to gain Regeneration III (0:05) and Absorption I (2:00).
+Consume to gain Regeneration III (0:05), Absorption I (2:00), and Speed I (0:10).
+<br><br>
+Cooldown: 1 second
+<br><br>
+### Shadow Blade
+Right click to gain Invisibility III and Speed III for 10 seconds. This is cancelled if you get hit or critical hit other mob.
+<br><br>
+Cooldown: 30 seconds
+<br><br>
+### Smelter's Pickaxe
+A pickaxe that smelts ores automatically.
 <br><br>
 ### Voidbox
 Place one Voidbox anywhere in the world, and upon placing the second, you will be teleported back to the first, consuming both.
 <br><br>
 ### World Breaker
-Instantly destroys blocks that are unbreakable or take a long time to mine (1 second cooldown).
+Instantly destroys blocks that are unbreakable or take a long time to mine.
 <br><br>
-### Smelter's Pickaxe
-Smelts ores automatically.
+Cooldown: 1 second
