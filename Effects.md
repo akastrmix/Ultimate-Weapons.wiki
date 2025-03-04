@@ -138,7 +138,7 @@ The `effects` field in the table functions the same as in the previous **Eternit
 | Field | Description | Default value |
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
-| `duration` | Time duration for how long the state remains active, matching the duration of the status effects | 200 |
+| `duration` | Time duration in ticks for how long the state remains active, matching the duration of the status effects | 200 |
 | `deactivate_condition` | Conditions under which the state will be forcibly deactivated, available options: `hit`, `crit_hit`, `taken_hit`, `taken_crit_hit` | `["crit_hit","taken_hit"]` |
 | `particle_id` | Particle played at the player when activating | `minecraft:large_smoke` |
 | `particle_spread` | Particle delta | 0.2 |
