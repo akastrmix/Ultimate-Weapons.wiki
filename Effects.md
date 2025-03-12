@@ -124,7 +124,7 @@ The `effects` field in the table functions the same as in the previous **Eternit
 ## Lightning Strike
 | Field | Description | Default value |
 | --- | --- | :---: |
-| `damage` | Damage dealt on hit | 5 |
+| `damage` | Damage dealt on hit | 4 |
 | `damage_type` | Damage type | `uws:true_damage` |
 | `lightning_immunity` | Immunity to lightning damage for players within bolt range | true |
 | `use_cooldown` | Cooldown ticks between activations | 140 |
