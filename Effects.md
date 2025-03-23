@@ -133,7 +133,7 @@ The `effects` field in the table functions the same as in the previous **Eternit
 ## Raze
 | Field | Description | Default value |
 | --- | --- | :---: |
-| `item_damage_multiplier` | Multiplier applied to item damage on activation | 0 |
+| `item_damage_multiplier` | Multiplier applied to item damage on activation | 50 |
 | `particles` | List of particles to be played | *N/A* |
 | `sound_event` | Sound played at the broken block when activating | `minecraft:entity.generic.explode` |
 | `sound_pitch` | Pitch of the sound played when activating | 1 |
@@ -168,7 +168,7 @@ The `effects` field in the table functions the same as in the previous **Eternit
 | Field | Description | Default value |
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
-| `duration` | Time duration in ticks for how long the state remains active, matching the duration of the status effects | 200 |
+| `duration` | Time duration in ticks the state remains active, matching the duration of the status effects | 200 |
 | `deactivate_conditions` | Conditions under which the state will be forcibly deactivated, available options: `hit`, `crit_hit`, `taken_hit`, `taken_crit_hit` | `["crit_hit","taken_hit"]` |
 | `particle_id` | Particle played at the player when activating | `minecraft:large_smoke` |
 | `particle_spread` | Particle delta | 0.2 |
@@ -196,7 +196,7 @@ The `effects` field in the table functions the same as in the previous **Eternit
 ## Smelting
 | Field | Description | Default value |
 | --- | --- | :---: |
-| `xp_multiplier` | Multiplier applied to the values of dropped XP | 1 |
+| `xp_multiplier` | Multiplier applied to the values of dropped XP (disabled if less than 0) | 1 |
 | `item_damage_multiplier` | Multiplier applied to item damage on activation | 0 |
 | `particle_id` | Particle played at the dropped ore when activating | `minecraft:flame` |
 | `particle_spread` | Particle delta | 0.2 |
