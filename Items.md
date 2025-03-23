@@ -16,6 +16,9 @@ Grants Strength I & Resistance I while wearing.
 ### Bloodlust
 Gradually gains additional levels of Sharpness with kills, up to a limit of 5.
 <br><br>
+### Cultivator's Hoe
+Upon breaking crops or nether wart, automatically replant from materials in your inventory.
+<br><br>
 ### Death's Scythe
 Deals 25% of your target's health as damage, and lifesteals 25% of the damage dealt.
 <br><br>
@@ -44,6 +47,11 @@ A pickaxe that smelts ores automatically.
 <br><br>
 ### Voidbox
 Place one Voidbox anywhere in the world, and upon placing the second, you will be teleported back to the first, consuming both.
+<br><br>
+### War Pick
+Mine a certain natural block to trigger a large explosion that destroys similar blocks in a 3×3×3 area.
+<br><br>
+Cooldown: 2 seconds
 <br><br>
 ### World Breaker
 Instantly destroys blocks that are unbreakable or take a long time to mine.
