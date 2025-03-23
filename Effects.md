@@ -128,6 +128,34 @@ The `effects` field in the table functions the same as in the previous **Eternit
 | `damage_type` | Damage type | `uws:true_damage` |
 | `lightning_immunity` | Immunity to lightning damage for players within bolt range | true |
 | `use_cooldown` | Cooldown ticks between activations | 140 |
+## Raze
+| Field | Description | Default value |
+| --- | --- | :---: |
+| `item_damage_multiplier` | Multiplier applied to item damage on activation | 0 |
+| `particles` | List of particles to be played | *N/A* |
+| `sound_event` | Sound played at the broken block when activating | `minecraft:entity.generic.explode` |
+| `sound_pitch` | Pitch of the sound played when activating | 1 |
+| `use_cooldown` | Cooldown ticks between activations | 40 |
+
+**Inside a particle:**
+| Field | Description |
+| --- | --- |
+| `id` | Particle id |
+| `spread` | Particle delta |
+| `speed` | Particle speed |
+| `count` | Particle count |
+## Replenish
+| Field | Description | Default value |
+| --- | --- | :---: |
+| `replant_protection` | When enabled, a temporary entity is spawned upon replanting to prevent accidental breaking | true |
+| `item_damage_multiplier` | Multiplier applied to item damage on activation | 0 |
+| `particle_id` | Particle played at the replanted crop when activating | `minecraft:mycelium` |
+| `particle_spread` | Particle delta | 0.125 |
+| `particle_speed` | Particle speed | 0 |
+| `particle_count` | Particle count | 5 |
+| `sound_event` | Sound played at the replanted crop when activating | `minecraft:intentionally_empty` |
+| `sound_pitch` | Pitch of the sound played when activating | 1 |
+| `use_cooldown` | Cooldown ticks between activations | 0 |
 ## Resilience
 | Field | Description | Default value |
 | --- | --- | :---: |
@@ -139,7 +167,7 @@ The `effects` field in the table functions the same as in the previous **Eternit
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
 | `duration` | Time duration in ticks for how long the state remains active, matching the duration of the status effects | 200 |
-| `deactivate_condition` | Conditions under which the state will be forcibly deactivated, available options: `hit`, `crit_hit`, `taken_hit`, `taken_crit_hit` | `["crit_hit","taken_hit"]` |
+| `deactivate_conditions` | Conditions under which the state will be forcibly deactivated, available options: `hit`, `crit_hit`, `taken_hit`, `taken_crit_hit` | `["crit_hit","taken_hit"]` |
 | `particle_id` | Particle played at the player when activating | `minecraft:large_smoke` |
 | `particle_spread` | Particle delta | 0.2 |
 | `particle_speed` | Particle speed | 0 |
@@ -166,6 +194,7 @@ The `effects` field in the table functions the same as in the previous **Eternit
 ## Smelting
 | Field | Description | Default value |
 | --- | --- | :---: |
+| `xp_multiplier` | Multiplier applied to the values of dropped XP | 1 |
 | `item_damage_multiplier` | Multiplier applied to item damage on activation | 0 |
 | `particle_id` | Particle played at the dropped ore when activating | `minecraft:flame` |
 | `particle_spread` | Particle delta | 0.2 |
