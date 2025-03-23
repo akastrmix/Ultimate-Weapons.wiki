@@ -11,6 +11,8 @@ Below are all the UWS effects, along with their [associated items](https://githu
 | Homing | Artemis' Bow | enchantment | enchantment |
 | Lifesteal | Death's Scythe | enchantment | enchantment |
 | Lightning Strike | Axe of Perun | enchantment | enchantment |
+| Raze | War Pick | enchantment | enchantment |
+| Replenish | Cultivator's Hoe | enchantment | enchantment |
 | Resilience | Barbarian Chestplate | enchantment | enchantment |
 | Shadow Step | Shadow Blade | advancement | `consumable` and `custom_data` |
 | Shatter | World Breaker | enchantment | enchantment |
