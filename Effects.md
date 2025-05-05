@@ -26,6 +26,7 @@ Below are the customizable options for each UWS effect with explanations and def
 | Field | Description | Default value |
 | --- | --- | :---: |
 | `can_be_broken_by` | Items required to break and collect the Anchor block | `#uws:can_break_anchor` |
+| `force_origin_view` | If enabled, player's rotation will be restored to the original placement when teleporting | false |
 | `particle_id` | Particle played before teleporting | `minecraft:large_smoke` |
 | `particle_spread` | Particle delta | 1 |
 | `particle_speed` | Particle speed | 0 |
@@ -114,7 +115,7 @@ The `effects` field in the table functions the same as in the previous **Eternit
 | Field | Description | Default value |
 | --- | --- | :---: |
 | `damage_percentage` | Percentage of the target’s health to drain | 25 |
-| `healing_percentage` | Percentage of the damage dealt to heal | 25 |
+| `heal_percentage` | Percentage of the damage dealt to heal | 25 |
 | `item_damage_multiplier` | Multiplier applied to item damage based on dealt damage | 50 |
 | `particle_id` | Particle played at the target on hit | `minecraft:block{block_state:"minecraft:redstone_block"}` |
 | `particle_spread` | Particle delta | 0.125 |
@@ -133,6 +134,8 @@ The `effects` field in the table functions the same as in the previous **Eternit
 ## Raze
 | Field | Description | Default value |
 | --- | --- | :---: |
+| `valid_blocks` | Blocks that can be destroyed by the explosion | `#uws:raze_valid_blocks` |
+| `mode` | destroy / keep / replace | destroy |
 | `item_damage_multiplier` | Multiplier applied to item damage on activation | 50 |
 | `particles` | List of particles to be played | *N/A* |
 | `sound_event` | Sound played at the broken block when activating | `minecraft:entity.generic.explode` |
@@ -184,6 +187,7 @@ The `effects` field in the table functions the same as in the previous **Eternit
 ## Shatter
 | Field | Description | Default value |
 | --- | --- | :---: |
+| `valid_blocks` | Blocks that can be affected by the effect | `#uws:shatter_valid_blocks` |
 | `mode` | destroy / keep / replace | destroy |
 | `item_damage_multiplier` | Multiplier applied to item damage on activation | 100 |
 | `particle_id` | Particle played at the target block when activating | `minecraft:gust_emitter_small` |
