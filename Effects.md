@@ -172,7 +172,7 @@ The `effects` field in the table functions the same as in the previous **Eternit
 | --- | --- | :---: |
 | `effects` | List of status effects to be applied | *N/A* |
 | `duration` | Time duration in ticks the state remains active, matching the duration of the status effects | 200 |
-| `deactivate_conditions` | Conditions under which the state will be forcibly deactivated, available options: `hit`, `crit_hit`, `taken_hit`, `taken_crit_hit` | `["crit_hit","taken_hit"]` |
+| `deactivate_conditions` | Conditions under which the state will be forcibly deactivated, available options: `hit`, `crit_hit`, `taken_hit`, `taken_crit_hit` | `[crit_hit,taken_hit]` |
 | `particle_id` | Particle played at the player when activating | `minecraft:large_smoke` |
 | `particle_spread` | Particle delta | 0.2 |
 | `particle_speed` | Particle speed | 0 |
@@ -200,7 +200,7 @@ The `effects` field in the table functions the same as in the previous **Eternit
 ## Smelting
 | Field | Description | Default value |
 | --- | --- | :---: |
-| `xp_multiplier` | Multiplier applied to the values of dropped XP (disabled if less than 0) | 1 |
+| `xp_multiplier` | Multiplier applied to the values of dropped XP (disabled if set to 0 and below) | 1 |
 | `item_damage_multiplier` | Multiplier applied to item damage on activation | 0 |
 | `particle_id` | Particle played at the dropped ore when activating | `minecraft:flame` |
 | `particle_spread` | Particle delta | 0.2 |
